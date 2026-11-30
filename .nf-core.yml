@@ -1,4 +1,4 @@
-bump_version: null
+bump_version:
 lint:
   files_exist:
     - CODE_OF_CONDUCT.md
@@ -35,4 +35,4 @@ template:
   outdir: .
   skip_features:
     - igenomes
-  version: 1.0.0
+  version: 1.1.0dev
